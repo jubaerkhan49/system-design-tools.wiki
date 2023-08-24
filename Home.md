@@ -6,13 +6,15 @@ List of the tools that I have used to make the comparison -
 * Microsoft Visio Pro
 
 # LucidChart
+
 ## Introduction
 Lucidchart is a great tool for designing UML diagrams. It is easy to use, powerful, collaborative, and affordable.
 However, it does have some limitations, such as being slow at times and lacking offline support. If you are
 looking for a tool that is perfect for every need, Lucidchart may not be the best choice. However, if you are
 looking for a user-friendly and affordable tool for creating UML diagrams, Lucidchart is a great option. Here
-are some pros and cons
-# Props
+are some pros and cons.
+
+## Props
 Easy to use: Even if you are not a technical artist, you can create professional-looking UML diagrams
 with Lucidchart. The drag-and-drop interface is intuitive and easy to learn, and there are plenty of
 templates and resources to help you get started.
@@ -27,7 +29,8 @@ locations.
 • Affordable: Lucidchart offers a free plan that is perfect for personal use. Paid plans start at just 5
 dollar per month and offer additional features, such as more storage space and the ability to export your
 diagrams in high-resolution formats
-# Cons
+
+## Cons
 Can be slow at times: Lucidchart can be slow at times, especially when you are working on large diagrams
 or with multiple users.
 • Lack of offline support: Lucidchart is a cloud-based application, so you cannot access your diagrams

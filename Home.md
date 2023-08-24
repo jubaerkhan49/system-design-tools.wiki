@@ -25,21 +25,21 @@ them to collaborate directly in the editor. This makes it easy to get feedback o
 work with others on a project.   
 • Cloud-based: Lucidchart is a cloud-based application, so you can access your diagrams from anywhere
 with an internet connection. This is great for teams that need to collaborate on diagrams across different
-locations.
+locations.   
 • Affordable: Lucidchart offers a free plan that is perfect for personal use. Paid plans start at just 5
 dollar per month and offer additional features, such as more storage space and the ability to export your
-diagrams in high-resolution formats
+diagrams in high-resolution formats   
 
 ## Cons
 Can be slow at times: Lucidchart can be slow at times, especially when you are working on large diagrams
-or with multiple users.
+or with multiple users.   
 • Lack of offline support: Lucidchart is a cloud-based application, so you cannot access your diagrams
-without an internet connection.
+without an internet connection.   
 Limited customization options: Lucidchart offers a limited number of customization options for your
-diagrams. If you need to create highly customized diagrams, you may need to use a different tool.
+diagrams. If you need to create highly customized diagrams, you may need to use a different tool.   
 • Can be difficult to learn: The learning curve for Lucidchart can be steep for some users. If you are not
 familiar with UML diagrams or with diagramming software in general, you may need some time to learn
-how to use Lucidchart effectively.
+how to use Lucidchart effectively.   
 
 
 

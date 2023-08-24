@@ -35,7 +35,7 @@ Can be slow at times: Lucidchart can be slow at times, especially when you are w
 or with multiple users.   
 • Lack of offline support: Lucidchart is a cloud-based application, so you cannot access your diagrams
 without an internet connection.   
-Limited customization options: Lucidchart offers a limited number of customization options for your
+• Limited customization options: Lucidchart offers a limited number of customization options for your
 diagrams. If you need to create highly customized diagrams, you may need to use a different tool.   
 • Can be difficult to learn: The learning curve for Lucidchart can be steep for some users. If you are not
 familiar with UML diagrams or with diagramming software in general, you may need some time to learn

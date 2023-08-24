@@ -6,7 +6,7 @@ List of the tools that I have used to make the comparison -
 * Microsoft Visio Pro
 
 # LucidChart
-#Introduction
+## Introduction
 Lucidchart is a great tool for designing UML diagrams. It is easy to use, powerful, collaborative, and affordable.
 However, it does have some limitations, such as being slow at times and lacking offline support. If you are
 looking for a tool that is perfect for every need, Lucidchart may not be the best choice. However, if you are

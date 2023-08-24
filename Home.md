@@ -19,7 +19,7 @@ Easy to use: Even if you are not a technical artist, you can create professional
 with Lucidchart. The drag-and-drop interface is intuitive and easy to learn, and there are plenty of
 templates and resources to help you get started.
 • Powerful: Lucidchart supports all types of UML diagrams, including class diagrams, sequence diagrams,
-activity diagrams, and more. You can also create custom shapes and symbols to meet your specific needs.
+activity diagrams, and more. You can also create custom shapes and symbols to meet your specific needs. <br/>
 • Collaborative: Lucidchart diagrams can be easily shared with others, either through a link or by inviting
 them to collaborate directly in the editor. This makes it easy to get feedback on your diagrams and to
 work with others on a project.
